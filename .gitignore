@@ -1,0 +1,31 @@
+
+# Maven build files
+target/
+*.class
+
+# Eclipse configuration
+.classpath
+.project
+.settings/
+.factorypath
+*.launch
+
+# Spring Boot local configuration
+.env
+.env.*
+application-local.properties
+application-secret.properties
+
+# Uploaded book images
+uploads/
+
+# Log files
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated help file
+HELP.md

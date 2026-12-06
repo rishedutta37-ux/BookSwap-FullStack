@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books | BookSwap</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html"><span class="logo-icon"><i class="fa-solid fa-book-open"></i></span>BookSwap</a>
+      <div class="nav-links"><a data-nav href="index.html">Home</a><a data-nav href="books.html">Books</a><a data-nav href="categories.html">Categories</a><a data-nav href="sellers.html">Sellers</a><a data-nav href="pricing.html">Pricing</a><a data-nav href="contact.html">Contact</a></div>
+      <div class="auth-buttons"><a class="login-btn" href="login.html">Login</a><a class="signup-btn" href="signup.html">Sign Up</a></div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div class="container">
+        <div><span class="page-kicker"><i class="fa-solid fa-book"></i> Marketplace</span><h1>Find the right books for your next semester.</h1><p>Search, filter, and contact student sellers from one organized listing page.</p></div>
+        <a class="btn btn-primary" href="sell.html"><i class="fa-solid fa-circle-plus"></i>Sell a Book</a>
+      </div>
+    </header>
+
+    <section>
+      <div class="container">
+        <div class="filter-panel">
+          <label class="sr-only" for="book-search">Search listings</label>
+          <input id="book-search" data-book-search type="search" placeholder="Search title, author, or subject">
+          <label class="sr-only" for="category-filter">Category</label>
+          <select id="category-filter" data-category-filter>
+            <option value="">All categories</option>
+            <option value="computer-science">Computer Science</option>
+            <option value="engineering">Engineering</option>
+            <option value="mathematics">Mathematics</option>
+            <option value="physics">Physics</option>
+            <option value="commerce">Commerce</option>
+            <option value="medical">Medical</option>
+            <option value="law">Law</option>
+            <option value="arts">Arts</option>
+          </select>
+          <label class="sr-only" for="condition-filter">Condition</label>
+          <select id="condition-filter" data-condition-filter>
+            <option value="">Any condition</option>
+            <option value="like-new">Like New</option>
+            <option value="excellent">Excellent</option>
+            <option value="good">Good</option>
+            <option value="used">Used</option>
+          </select>
+        </div>
+
+        <p class="results-note" data-results-count>0 listings found</p>
+        <div class="empty-state" data-empty-state>No books match those filters. Try a different subject or condition.</div>
+
+        <div class="book-grid" id="book-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-container">
+        <div><h3>BookSwap</h3><p>Exchange knowledge, not just books.</p></div>
+        <div><h4>Quick Links</h4><a href="index.html">Home</a><a href="books.html">Books</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+        <div><h4>Marketplace</h4><a href="categories.html">Categories</a><a href="sellers.html">Sellers</a><a href="sell.html">Sell a Book</a><span class="muted">Terms & Conditions</span></div>
+        <div><h4>Follow Us</h4><div class="social-icons"><a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></div></div>
+      </div>
+      <p class="footer-bottom">© <span data-year>2026</span> BookSwap. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/books.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

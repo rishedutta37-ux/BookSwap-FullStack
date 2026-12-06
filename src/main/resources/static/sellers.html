@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sellers | BookSwap</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html"><span class="logo-icon"><i class="fa-solid fa-book-open"></i></span>BookSwap</a>
+      <div class="nav-links"><a data-nav href="index.html">Home</a><a data-nav href="books.html">Books</a><a data-nav href="categories.html">Categories</a><a data-nav href="sellers.html">Sellers</a><a data-nav href="pricing.html">Pricing</a><a data-nav href="contact.html">Contact</a></div>
+      <div class="auth-buttons"><a class="login-btn" href="login.html">Login</a><a class="signup-btn" href="signup.html">Sign Up</a></div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div class="container">
+        <div><span class="page-kicker"><i class="fa-solid fa-user-check"></i> Sellers</span><h1>Buy from trusted students near you.</h1><p>Discover active sellers, ratings, available books, and safe campus exchange practices.</p></div>
+        <a class="btn btn-primary" href="sell.html"><i class="fa-solid fa-store"></i>Become a Seller</a>
+      </div>
+    </header>
+
+    <section>
+      <div class="container seller-grid">
+        <article class="seller-card reveal"><div class="seller-cover"></div><div class="seller-body"><img class="seller-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul Sharma"><h3>Rahul Sharma</h3><p class="muted">Computer Science - Final year</p><div class="seller-stats"><span class="pill pill-yellow">4.9 rating</span><span class="pill">20 books</span><span class="pill pill-green">Verified</span></div><button class="btn btn-primary" type="button" data-notify="Seller profile pages are coming soon.">View Profile</button></div></article>
+        <article class="seller-card reveal"><div class="seller-cover"></div><div class="seller-body"><img class="seller-avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya Sharma"><h3>Priya Sharma</h3><p class="muted">Commerce - Semester 6</p><div class="seller-stats"><span class="pill pill-yellow">4.8 rating</span><span class="pill">14 books</span><span class="pill pill-green">Verified</span></div><button class="btn btn-primary" type="button" data-notify="Seller profile pages are coming soon.">View Profile</button></div></article>
+        <article class="seller-card reveal"><div class="seller-cover"></div><div class="seller-body"><img class="seller-avatar" src="https://randomuser.me/api/portraits/men/85.jpg" alt="Amit Kumar"><h3>Amit Kumar</h3><p class="muted">Mechanical Engineering - Alumni</p><div class="seller-stats"><span class="pill pill-yellow">4.7 rating</span><span class="pill">11 books</span><span class="pill pill-green">Verified</span></div><button class="btn btn-primary" type="button" data-notify="Seller profile pages are coming soon.">View Profile</button></div></article>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-heading"><h2>Safe Exchange Standards</h2><p>BookSwap is designed around transparent student listings and practical campus exchange habits.</p></div>
+        <div class="trust-grid">
+          <article class="trust-card reveal"><i class="fa-solid fa-id-card"></i><h3>Student Context</h3><p>Seller cards show department, available books, and rating signals.</p></article>
+          <article class="trust-card reveal"><i class="fa-solid fa-location-dot"></i><h3>Campus Pickup</h3><p>Prefer library, department, and common campus pickup points.</p></article>
+          <article class="trust-card reveal"><i class="fa-solid fa-shield-halved"></i><h3>Condition First</h3><p>Buyers can review price and condition before arranging contact.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-container">
+        <div><h3>BookSwap</h3><p>Exchange knowledge, not just books.</p></div>
+        <div><h4>Quick Links</h4><a href="index.html">Home</a><a href="books.html">Books</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+        <div><h4>Marketplace</h4><a href="categories.html">Categories</a><a href="sellers.html">Sellers</a><a href="sell.html">Sell a Book</a><span class="muted">Privacy Policy</span></div>
+        <div><h4>Follow Us</h4><div class="social-icons"><a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></div></div>
+      </div>
+      <p class="footer-bottom">© <span data-year>2026</span> BookSwap. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>
